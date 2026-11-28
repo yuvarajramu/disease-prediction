@@ -1,0 +1,12 @@
+tabular:
+  model: xgboost
+  target_column: TODO_DEFINE_TARGET
+  random_state: 42
+  test_size: 0.2
+  validation_size: 0.2
+
+image:
+  framework: tensorflow
+  task: TODO_DEFINE_IMAGE_TASK
+  image_size: [224, 224]
+  batch_size: 32

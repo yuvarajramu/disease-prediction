@@ -1,0 +1,26 @@
+# Core data and ML
+numpy
+pandas
+polars
+scikit-learn
+xgboost
+plotly
+
+# Medical image deep learning
+tensorflow
+Pillow
+
+# Retrieval and LLM integration
+faiss-cpu
+sentence-transformers
+openai
+
+# App, experiment tracking and validation
+gradio
+wandb
+pydantic
+python-dotenv
+
+# Development and tests
+pytest
+jupyter
